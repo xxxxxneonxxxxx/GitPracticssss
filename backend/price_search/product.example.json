@@ -1,0 +1,14 @@
+{
+  "name": "Apple iPhone 16 Pro",
+  "brand": "Apple",
+  "model": "A3293",
+  "mpn": "MYNG3RX/A",
+  "sku": "123456",
+  "gtin": "0195949123456",
+  "gtin_type": "GTIN-13",
+  "ean": "195949123456",
+  "upc": null,
+  "source_url": "https://example.com/product",
+  "source": "json-ld",
+  "confidence": 0.98
+}

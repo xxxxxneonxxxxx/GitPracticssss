@@ -1,0 +1,33 @@
+# Local environments and generated files
+.venv/
+.venv-*/
+**/.venv/
+**/.venv-*/
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.DS_Store
+**/.DS_Store
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Generated reports and browser state
+dns_test_report.json
+website_checks.json
+storage/
+**/storage/

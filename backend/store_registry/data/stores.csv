@@ -1,0 +1,151 @@
+id,name,brand,category,country,region,city,address,latitude,longitude,website,product_search_url,search_support,phone,opening_hours,osm_id,source,updated_at
+1,Ozon,Ozon,marketplace,RU,,,,,,https://www.ozon.ru,,not_configured,,,web:1,official_website,2026-07-21T12:44:47+00:00
+2,Wildberries,Wildberries,marketplace,RU,,,,,,https://www.wildberries.ru,,not_configured,,,web:2,official_website,2026-07-21T12:44:47+00:00
+3,Yandex Market,Yandex Market,marketplace,RU,,,,,,https://market.yandex.ru,,not_configured,,,web:3,official_website,2026-07-21T12:44:47+00:00
+4,Megamarket,Megamarket,marketplace,RU,,,,,,https://megamarket.ru,https://megamarket.ru/search?q={query},accessible,,,web:4,official_website,2026-07-21T12:44:47+00:00
+5,AliExpress Russia,AliExpress Russia,marketplace,RU,,,,,,https://aliexpress.ru,,not_configured,,,web:5,official_website,2026-07-21T12:44:47+00:00
+6,Avito,Avito,marketplace,RU,,,,,,https://www.avito.ru,,not_configured,,,web:6,official_website,2026-07-21T12:44:47+00:00
+7,Flowwow,Flowwow,marketplace,RU,,,,,,https://flowwow.com,,not_configured,,,web:7,official_website,2026-07-21T12:44:47+00:00
+8,DNS,DNS,electronics,RU,,,,,,https://www.dns-shop.ru,,not_configured,,,web:8,official_website,2026-07-21T12:44:47+00:00
+9,Citilink,Citilink,electronics,RU,,,,,,https://www.citilink.ru,,not_configured,,,web:9,official_website,2026-07-21T12:44:47+00:00
+10,M.Video,M.Video,electronics,RU,,,,,,https://www.mvideo.ru,https://www.mvideo.ru/search?q={query},accessible,,,web:10,official_website,2026-07-21T12:44:47+00:00
+11,Eldorado,Eldorado,electronics,RU,,,,,,https://www.eldorado.ru,,not_configured,,,web:11,official_website,2026-07-21T12:44:47+00:00
+12,OLDI,OLDI,electronics,RU,,,,,,https://www.oldi.ru,,not_configured,,,web:12,official_website,2026-07-21T12:44:47+00:00
+13,NIX,NIX,electronics,RU,,,,,,https://www.nix.ru,,not_configured,,,web:13,official_website,2026-07-21T12:44:47+00:00
+14,Regard,Regard,electronics,RU,,,,,,https://www.regard.ru,https://www.regard.ru/search?q={query},accessible,,,web:14,official_website,2026-07-21T12:44:47+00:00
+15,Online Trade,Online Trade,electronics,RU,,,,,,https://www.onlinetrade.ru,https://www.onlinetrade.ru/search?q={query},accessible,,,web:15,official_website,2026-07-21T12:44:47+00:00
+16,KNS,KNS,electronics,RU,,,,,,https://www.kns.ru,,not_configured,,,web:16,official_website,2026-07-21T12:44:47+00:00
+17,XCOM,XCOM,electronics,RU,,,,,,https://www.xcom-shop.ru,https://www.xcom-shop.ru/search?q={query},accessible,,,web:17,official_website,2026-07-21T12:44:47+00:00
+18,Kcentr,Kcentr,electronics,RU,,,,,,https://www.kcentr.ru,,not_configured,,,web:18,official_website,2026-07-21T12:44:47+00:00
+19,Pleer,Pleer,electronics,RU,,,,,,https://www.pleer.ru,,not_configured,,,web:19,official_website,2026-07-21T12:44:47+00:00
+20,3Logic,3Logic,electronics,RU,,,,,,https://www.3logic.ru,https://3logic.ru/search/?q={query},accessible,,,web:20,official_website,2026-07-21T12:44:47+00:00
+21,Cstore,Cstore,electronics,RU,,,,,,https://www.c-store.ru,,not_configured,,,web:21,official_website,2026-07-21T12:44:47+00:00
+22,iPort,iPort,electronics,RU,,,,,,https://iport.ru,,not_configured,,,web:22,official_website,2026-07-21T12:44:47+00:00
+23,re:Store,re:Store,electronics,RU,,,,,,https://re-store.ru,https://re-store.ru/search?q={query},unreachable,,,web:23,official_website,2026-07-21T12:44:47+00:00
+24,Huawei,Huawei,electronics,RU,,,,,,https://consumer.huawei.com/ru,,not_configured,,,web:24,official_website,2026-07-21T12:44:47+00:00
+25,Xiaomi,Xiaomi,electronics,RU,,,,,,https://mi.com/ru,https://www.mi.com/search?q={query},accessible,,,web:25,official_website,2026-07-21T12:44:47+00:00
+26,Haier,Haier,electronics,RU,,,,,,https://haieronline.ru,https://haieronline.ru/search?q={query},accessible,,,web:26,official_website,2026-07-21T12:44:47+00:00
+27,Samsung,Samsung,electronics,RU,,,,,,https://www.samsung.com/ru,,not_configured,,,web:27,official_website,2026-07-21T12:44:47+00:00
+28,LG,LG,electronics,RU,,,,,,https://www.lg.com/ru,,not_configured,,,web:28,official_website,2026-07-21T12:44:47+00:00
+29,Tefal,Tefal,electronics,RU,,,,,,https://tefal.ru,,not_configured,,,web:29,official_website,2026-07-21T12:44:47+00:00
+30,Polaris,Polaris,electronics,RU,,,,,,https://polaris.ru,https://polaris.ru/search?q={query},unreachable,,,web:30,official_website,2026-07-21T12:44:47+00:00
+31,Redmond,Redmond,electronics,RU,,,,,,https://redmond.company,,not_configured,,,web:31,official_website,2026-07-21T12:44:47+00:00
+32,Bork,Bork,electronics,RU,,,,,,https://www.bork.ru,,not_configured,,,web:32,official_website,2026-07-21T12:44:47+00:00
+33,Hoff,Hoff,furniture,RU,,,,,,https://hoff.ru,,not_configured,,,web:33,official_website,2026-07-21T12:44:47+00:00
+34,Divan.ru,Divan.ru,furniture,RU,,,,,,https://www.divan.ru,https://www.divan.ru/?search={query},accessible,,,web:34,official_website,2026-07-21T12:44:47+00:00
+35,Askona,Askona,furniture,RU,,,,,,https://www.askona.ru,,not_configured,,,web:35,official_website,2026-07-21T12:44:47+00:00
+36,Ormatek,Ormatek,furniture,RU,,,,,,https://ormatek.com,,not_configured,,,web:36,official_website,2026-07-21T12:44:47+00:00
+37,Stolplit,Stolplit,furniture,RU,,,,,,https://www.stolplit.ru,,not_configured,,,web:37,official_website,2026-07-21T12:44:47+00:00
+38,Lazurit,Lazurit,furniture,RU,,,,,,https://lazurit.com,https://lazurit.com/search?q={query},accessible,,,web:38,official_website,2026-07-21T12:44:47+00:00
+39,Shatura,Shatura,furniture,RU,,,,,,https://www.shatura.com,,not_configured,,,web:39,official_website,2026-07-21T12:44:47+00:00
+40,Mnogomebeli,Mnogomebeli,furniture,RU,,,,,,https://mnogomebeli.com,https://mnogomebeli.com/search/?q={query},accessible,,,web:40,official_website,2026-07-21T12:44:47+00:00
+41,BestMebelShop,BestMebelShop,furniture,RU,,,,,,https://www.bestmebelshop.ru,https://www.bestmebelshop.ru/search/index.php?q={query},accessible,,,web:41,official_website,2026-07-21T12:44:47+00:00
+42,Lemana PRO,Lemana PRO,home_improvement,RU,,,,,,https://lemanapro.ru,,not_configured,,,web:42,official_website,2026-07-21T12:44:47+00:00
+43,Petrovich,Petrovich,home_improvement,RU,,,,,,https://petrovich.ru,,not_configured,,,web:43,official_website,2026-07-21T12:44:47+00:00
+44,VseInstrumenti,VseInstrumenti,home_improvement,RU,,,,,,https://www.vseinstrumenti.ru,,not_configured,,,web:44,official_website,2026-07-21T12:44:47+00:00
+45,220 Volt,220 Volt,home_improvement,RU,,,,,,https://www.220-volt.ru,,not_configured,,,web:45,official_website,2026-07-21T12:44:47+00:00
+46,Krepkom,Krepkom,home_improvement,RU,,,,,,https://krepkom.ru,,not_configured,,,web:46,official_website,2026-07-21T12:44:47+00:00
+47,Santehnika Online,Santehnika Online,home_improvement,RU,,,,,,https://santehnika-online.ru,,not_configured,,,web:47,official_website,2026-07-21T12:44:47+00:00
+48,Vprok,Vprok,groceries,RU,,,,,,https://www.vprok.ru,https://www.vprok.ru/search?q={query},accessible,,,web:48,official_website,2026-07-21T12:44:47+00:00
+49,Perekrestok,Perekrestok,groceries,RU,,,,,,https://www.perekrestok.ru,https://www.perekrestok.ru/search?q={query},accessible,,,web:49,official_website,2026-07-21T12:44:47+00:00
+50,Pyaterochka Delivery,Pyaterochka Delivery,groceries,RU,,,,,,https://dostavka.5ka.ru,,not_configured,,,web:50,official_website,2026-07-21T12:44:47+00:00
+51,Magnit,Magnit,groceries,RU,,,,,,https://magnit.ru,https://magnit.ru/search?q={query},accessible,,,web:51,official_website,2026-07-21T12:44:47+00:00
+52,Lenta,Lenta,groceries,RU,,,,,,https://lenta.com,,not_configured,,,web:52,official_website,2026-07-21T12:44:47+00:00
+53,METRO,METRO,groceries,RU,,,,,,https://online.metro-cc.ru,https://online.metro-cc.ru/search?q={query},accessible,,,web:53,official_website,2026-07-21T12:44:47+00:00
+54,Azbuka Vkusa,Azbuka Vkusa,groceries,RU,,,,,,https://av.ru,,not_configured,,,web:54,official_website,2026-07-21T12:44:47+00:00
+55,Samokat,Samokat,groceries,RU,,,,,,https://samokat.ru,https://samokat.ru/search?q={query},accessible,,,web:55,official_website,2026-07-21T12:44:47+00:00
+56,Yandex Lavka,Yandex Lavka,groceries,RU,,,,,,https://lavka.yandex.ru,,not_configured,,,web:56,official_website,2026-07-21T12:44:47+00:00
+57,Spar,Spar,groceries,RU,,,,,,https://myspar.ru,,not_configured,,,web:57,official_website,2026-07-21T12:44:47+00:00
+58,VkusVill,VkusVill,groceries,RU,,,,,,https://vkusvill.ru,,not_configured,,,web:58,official_website,2026-07-21T12:44:47+00:00
+59,Utkonos,Utkonos,groceries,RU,,,,,,https://www.utkonos.ru,,not_configured,,,web:59,official_website,2026-07-21T12:44:47+00:00
+60,Chitai-gorod,Chitai-gorod,books,RU,,,,,,https://www.chitai-gorod.ru,https://www.chitai-gorod.ru/search?q={query},accessible,,,web:60,official_website,2026-07-21T12:44:47+00:00
+61,Book24,Book24,books,RU,,,,,,https://book24.ru,https://book24.ru/search/?q={query},accessible,,,web:61,official_website,2026-07-21T12:44:47+00:00
+62,Labirint,Labirint,books,RU,,,,,,https://www.labirint.ru,,not_configured,,,web:62,official_website,2026-07-21T12:44:47+00:00
+63,My-shop,My-shop,books,RU,,,,,,https://my-shop.ru,,not_configured,,,web:63,official_website,2026-07-21T12:44:47+00:00
+64,LitRes,LitRes,books,RU,,,,,,https://www.litres.ru,https://www.litres.ru/search/?q={query},accessible,,,web:64,official_website,2026-07-21T12:44:47+00:00
+65,Biblio-Globus,Biblio-Globus,books,RU,,,,,,https://www.biblio-globus.ru,,not_configured,,,web:65,official_website,2026-07-21T12:44:47+00:00
+66,Mann Ivanov Ferber,Mann Ivanov Ferber,books,RU,,,,,,https://www.mann-ivanov-ferber.ru,https://www.mann-ivanov-ferber.ru/catalog/search/?query={query},accessible,,,web:66,official_website,2026-07-21T12:44:47+00:00
+67,Lamoda,Lamoda,fashion,RU,,,,,,https://www.lamoda.ru,,not_configured,,,web:67,official_website,2026-07-21T12:44:47+00:00
+68,Lime,Lime,fashion,RU,,,,,,https://lime-shop.ru,,not_configured,,,web:68,official_website,2026-07-21T12:44:47+00:00
+69,Befree,Befree,fashion,RU,,,,,,https://befree.ru,,not_configured,,,web:69,official_website,2026-07-21T12:44:47+00:00
+70,Zolla,Zolla,fashion,RU,,,,,,https://zolla.com,https://zolla.com/search?q={query},accessible,,,web:70,official_website,2026-07-21T12:44:47+00:00
+71,O'STIN,O'STIN,fashion,RU,,,,,,https://ostin.com,,not_configured,,,web:71,official_website,2026-07-21T12:44:47+00:00
+72,Sela,Sela,fashion,RU,,,,,,https://www.sela.ru,https://www.sela.ru/search/?query={query},accessible,,,web:72,official_website,2026-07-21T12:44:47+00:00
+73,Love Republic,Love Republic,fashion,RU,,,,,,https://loverepublic.ru,,not_configured,,,web:73,official_website,2026-07-21T12:44:47+00:00
+74,12Storeez,12Storeez,fashion,RU,,,,,,https://12storeez.com,,not_configured,,,web:74,official_website,2026-07-21T12:44:47+00:00
+75,Rendez-Vous,Rendez-Vous,fashion,RU,,,,,,https://www.rendez-vous.ru,https://www.rendez-vous.ru/catalog/search/?Search%5Bq%5D={query},accessible,,,web:75,official_website,2026-07-21T12:44:47+00:00
+76,Tsum,Tsum,fashion,RU,,,,,,https://www.tsum.ru,,not_configured,,,web:76,official_website,2026-07-21T12:44:47+00:00
+77,Kari,Kari,fashion,RU,,,,,,https://kari.com,,not_configured,,,web:77,official_website,2026-07-21T12:44:47+00:00
+78,Respect,Respect,fashion,RU,,,,,,https://respect-shoes.ru,https://respect-shoes.ru/catalog/search/?q={query},accessible,,,web:78,official_website,2026-07-21T12:44:47+00:00
+79,Modis,Modis,fashion,RU,,,,,,https://modis.ru,,not_configured,,,web:79,official_website,2026-07-21T12:44:47+00:00
+80,Gloria Jeans,Gloria Jeans,fashion,RU,,,,,,https://www.gloria-jeans.ru,https://www.gloria-jeans.ru/search?q={query},accessible,,,web:80,official_website,2026-07-21T12:44:47+00:00
+81,Finn Flare,Finn Flare,fashion,RU,,,,,,https://www.finn-flare.ru,https://www.finn-flare.ru/search?q={query},accessible,,,web:81,official_website,2026-07-21T12:44:47+00:00
+82,L'Etoile,L'Etoile,beauty,RU,,,,,,https://www.letu.ru,https://www.letu.ru/search?q={query},accessible,,,web:82,official_website,2026-07-21T12:44:47+00:00
+83,Rive Gauche,Rive Gauche,beauty,RU,,,,,,https://rivegauche.ru,,not_configured,,,web:83,official_website,2026-07-21T12:44:47+00:00
+84,Golden Apple,Golden Apple,beauty,RU,,,,,,https://goldapple.ru,https://goldapple.ru/search?q={query},accessible,,,web:84,official_website,2026-07-21T12:44:47+00:00
+85,Podruzhka,Podruzhka,beauty,RU,,,,,,https://www.podrygka.ru,https://www.podrygka.ru/catalog/?search={query},accessible,,,web:85,official_website,2026-07-21T12:44:47+00:00
+86,Ile de Beaute,Ile de Beaute,beauty,RU,,,,,,https://iledebeaute.ru,,not_configured,,,web:86,official_website,2026-07-21T12:44:47+00:00
+87,Randewoo,Randewoo,beauty,RU,,,,,,https://randewoo.ru,https://randewoo.ru/search?q={query},accessible,,,web:87,official_website,2026-07-21T12:44:47+00:00
+88,KrasotkaPro,KrasotkaPro,beauty,RU,,,,,,https://krasotkapro.ru,https://www.krasotkapro.ru/search/?q={query},accessible,,,web:88,official_website,2026-07-21T12:44:47+00:00
+89,Eapteka,Eapteka,pharmacy,RU,,,,,,https://www.eapteka.ru,,not_configured,,,web:89,official_website,2026-07-21T12:44:47+00:00
+90,Zdravcity,Zdravcity,pharmacy,RU,,,,,,https://zdravcity.ru,,not_configured,,,web:90,official_website,2026-07-21T12:44:47+00:00
+91,Apteka.ru,Apteka.ru,pharmacy,RU,,,,,,https://apteka.ru,https://apteka.ru/search?q={query},accessible,,,web:91,official_website,2026-07-21T12:44:47+00:00
+92,Rigla,Rigla,pharmacy,RU,,,,,,https://www.rigla.ru,https://www.rigla.ru/search?q={query},accessible,,,web:92,official_website,2026-07-21T12:44:47+00:00
+93,Stolichki,Stolichki,pharmacy,RU,,,,,,https://stolichki.ru,,not_configured,,,web:93,official_website,2026-07-21T12:44:47+00:00
+94,36.6,36.6,pharmacy,RU,,,,,,https://366.ru,https://366.ru/search?q={query},accessible,,,web:94,official_website,2026-07-21T12:44:47+00:00
+95,Asna,Asna,pharmacy,RU,,,,,,https://asna.ru,,not_configured,,,web:95,official_website,2026-07-21T12:44:47+00:00
+96,Sportmaster,Sportmaster,sports,RU,,,,,,https://www.sportmaster.ru,,not_configured,,,web:96,official_website,2026-07-21T12:44:47+00:00
+97,Kant,Kant,sports,RU,,,,,,https://www.kant.ru,,not_configured,,,web:97,official_website,2026-07-21T12:44:47+00:00
+98,Trial-Sport,Trial-Sport,sports,RU,,,,,,https://trial-sport.ru,https://trial-sport.ru/search/?q={query},accessible,,,web:98,official_website,2026-07-21T12:44:47+00:00
+99,Alpindustria,Alpindustria,sports,RU,,,,,,https://alpindustria.ru,https://alpindustria.ru/search?q={query},accessible,,,web:99,official_website,2026-07-21T12:44:47+00:00
+100,Desport,Desport,sports,RU,,,,,,https://desport.ru,,not_configured,,,web:100,official_website,2026-07-21T12:44:47+00:00
+101,Bike Center,Bike Center,sports,RU,,,,,,https://bike-centre.ru,,not_configured,,,web:101,official_website,2026-07-21T12:44:47+00:00
+102,Exist,Exist,auto,RU,,,,,,https://exist.ru,,not_configured,,,web:102,official_website,2026-07-21T12:44:47+00:00
+103,Emex,Emex,auto,RU,,,,,,https://emex.ru,,not_configured,,,web:103,official_website,2026-07-21T12:44:47+00:00
+104,Autodoc,Autodoc,auto,RU,,,,,,https://www.autodoc.ru,https://www.autodoc.ru/search?q={query},accessible,,,web:104,official_website,2026-07-21T12:44:47+00:00
+105,Autopiter,Autopiter,auto,RU,,,,,,https://autopiter.ru,https://autopiter.ru/goods-search-form?query={query},accessible,,,web:105,official_website,2026-07-21T12:44:47+00:00
+106,Kolesa Darom,Kolesa Darom,auto,RU,,,,,,https://kolesa-darom.ru,https://www.kolesa-darom.ru/search/?q={query},accessible,,,web:106,official_website,2026-07-21T12:44:47+00:00
+107,4tochki,4tochki,auto,RU,,,,,,https://4tochki.ru,,not_configured,,,web:107,official_website,2026-07-21T12:44:47+00:00
+108,Shinservice,Shinservice,auto,RU,,,,,,https://www.shinservice.ru,https://www.shinservice.ru/search?q={query},accessible,,,web:108,official_website,2026-07-21T12:44:47+00:00
+109,Avtoall,Avtoall,auto,RU,,,,,,https://www.avtoall.ru,,not_configured,,,web:109,official_website,2026-07-21T12:44:47+00:00
+110,Rossko,Rossko,auto,RU,,,,,,https://rossko.ru,https://rossko.ru/search?q={query},accessible,,,web:110,official_website,2026-07-21T12:44:47+00:00
+111,Detmir,Detmir,children,RU,,,,,,https://www.detmir.ru,,not_configured,,,web:111,official_website,2026-07-21T12:44:47+00:00
+112,Akusherstvo,Akusherstvo,children,RU,,,,,,https://www.akusherstvo.ru,,not_configured,,,web:112,official_website,2026-07-21T12:44:47+00:00
+113,Rich Family,Rich Family,children,RU,,,,,,https://richfamily.ru,https://richfamily.ru/search?q={query},accessible,,,web:113,official_website,2026-07-21T12:44:47+00:00
+114,Toy.ru,Toy.ru,children,RU,,,,,,https://www.toy.ru,,not_configured,,,web:114,official_website,2026-07-21T12:44:47+00:00
+115,4 Lapy,4 Lapy,pets,RU,,,,,,https://4lapy.ru,,not_configured,,,web:115,official_website,2026-07-21T12:44:47+00:00
+116,Beethoven,Beethoven,pets,RU,,,,,,https://www.bethowen.ru,https://www.bethowen.ru/search?q={query},unreachable,,,web:116,official_website,2026-07-21T12:44:47+00:00
+117,Magizoo,Magizoo,pets,RU,,,,,,https://magizoo.ru,https://magizoo.ru/search/index.php?q={query},accessible,,,web:117,official_website,2026-07-21T12:44:47+00:00
+118,Zoopassage,Zoopassage,pets,RU,,,,,,https://zoopassage.ru,https://zoopassage.ru/search/index.php?q={query},accessible,,,web:118,official_website,2026-07-21T12:44:47+00:00
+119,Petshop,Petshop,pets,RU,,,,,,https://www.petshop.ru,https://www.petshop.ru/search?q={query},accessible,,,web:119,official_website,2026-07-21T12:44:47+00:00
+120,Sunlight,Sunlight,jewelry,RU,,,,,,https://sunlight.net,,not_configured,,,web:120,official_website,2026-07-21T12:44:47+00:00
+121,585 Gold,585 Gold,jewelry,RU,,,,,,https://www.585zolotoy.ru,,not_configured,,,web:121,official_website,2026-07-21T12:44:47+00:00
+122,Sokolov,Sokolov,jewelry,RU,,,,,,https://sokolov.ru,,not_configured,,,web:122,official_website,2026-07-21T12:44:47+00:00
+123,Adamas,Adamas,jewelry,RU,,,,,,https://www.adamas.ru,https://adamas.ru/search?q={query},accessible,,,web:123,official_website,2026-07-21T12:44:47+00:00
+124,AllTime,AllTime,jewelry,RU,,,,,,https://www.alltime.ru,https://www.alltime.ru/search/?q={query},accessible,,,web:124,official_website,2026-07-21T12:44:47+00:00
+125,Pult,Pult,audio,RU,,,,,,https://www.pult.ru,,not_configured,,,web:125,official_website,2026-07-21T12:44:47+00:00
+126,Doctorhead,Doctorhead,audio,RU,,,,,,https://doctorhead.ru,https://doctorhead.ru/search/?q={query},accessible,,,web:126,official_website,2026-07-21T12:44:47+00:00
+127,Audiomania,Audiomania,audio,RU,,,,,,https://www.audiomania.ru,,not_configured,,,web:127,official_website,2026-07-21T12:44:47+00:00
+128,Muztorg,Muztorg,music,RU,,,,,,https://www.muztorg.ru,,not_configured,,,web:128,official_website,2026-07-21T12:44:47+00:00
+129,Skifmusic,Skifmusic,music,RU,,,,,,https://skifmusic.ru,https://skifmusic.ru/search?q={query},accessible,,,web:129,official_website,2026-07-21T12:44:47+00:00
+130,Kuchenland,Kuchenland,home,RU,,,,,,https://www.kuchenland.ru,https://www.kuchenland.ru/search?q={query},accessible,,,web:130,official_website,2026-07-21T12:44:47+00:00
+131,Posuda Center,Posuda Center,home,RU,,,,,,https://posudacenter.ru,https://posudacenter.ru/catalog/?q={query},accessible,,,web:131,official_website,2026-07-21T12:44:47+00:00
+132,Domovoy,Domovoy,home,RU,,,,,,https://www.domovoy.ru,,not_configured,,,web:132,official_website,2026-07-21T12:44:47+00:00
+133,Galamart,Galamart,home,RU,,,,,,https://galamart.ru,,not_configured,,,web:133,official_website,2026-07-21T12:44:47+00:00
+134,Fix Price,Fix Price,home,RU,,,,,,https://fix-price.com,,not_configured,,,web:134,official_website,2026-07-21T12:44:47+00:00
+135,Komus,Komus,office,RU,,,,,,https://www.komus.ru,,not_configured,,,web:135,official_website,2026-07-21T12:44:47+00:00
+136,OfficeMag,OfficeMag,office,RU,,,,,,https://www.officemag.ru,,not_configured,,,web:136,official_website,2026-07-21T12:44:47+00:00
+137,Brauberg,Brauberg,office,RU,,,,,,https://brauberg.ru,,not_configured,,,web:137,official_website,2026-07-21T12:44:47+00:00
+138,Kantata,Kantata,food,RU,,,,,,https://www.kantata.ru,,not_configured,,,web:138,official_website,2026-07-21T12:44:47+00:00
+139,Krasnoe & Beloe,Krasnoe & Beloe,groceries,RU,,,,,,https://krasnoeibeloe.ru,https://krasnoeibeloe.ru/catalog/?q={query},accessible,,,web:139,official_website,2026-07-21T12:44:47+00:00
+140,WineStyle,WineStyle,food,RU,,,,,,https://winestyle.ru,,not_configured,,,web:140,official_website,2026-07-21T12:44:47+00:00
+141,SimpleWine,SimpleWine,food,RU,,,,,,https://simplewine.ru,,not_configured,,,web:141,official_website,2026-07-21T12:44:47+00:00
+142,OGO!,OGO!,electronics,RU,,,,,,https://ogo1.ru,https://ogo1.ru/search/?q={query},accessible,,,web:142,official_website,2026-07-21T12:44:47+00:00
+143,Tekhnonout,Tekhnonout,electronics,RU,,,,,,https://tekhnonout.ru,https://tekhnonout.ru/products/search?text={query},accessible,,,web:143,official_website,2026-07-21T12:44:47+00:00
+144,Electrozon,Electrozon,electronics,RU,,,,,,https://electrozon.ru,,not_configured,,,web:144,official_website,2026-07-21T12:44:47+00:00
+145,F5IT,F5IT,electronics,RU,,,,,,https://f5it.ru,https://f5it.ru/catalog/?q={query},accessible,,,web:145,official_website,2026-07-21T12:44:47+00:00
+146,VseMayki,VseMayki,fashion,RU,,,,,,https://www.vsemayki.ru,https://www.vsemayki.ru/search?q={query},accessible,,,web:146,official_website,2026-07-21T12:44:47+00:00
+147,Baon,Baon,fashion,RU,,,,,,https://baon.ru,https://baon.ru/search?q={query},accessible,,,web:147,official_website,2026-07-21T12:44:47+00:00
+148,Zenden,Zenden,fashion,RU,,,,,,https://zenden.ru,https://zenden.ru/catalog/search/?q={query},accessible,,,web:148,official_website,2026-07-21T12:44:47+00:00
+149,Ralf Ringer,Ralf Ringer,fashion,RU,,,,,,https://ralf.ru,https://ralf.ru/?form_text_14={query},accessible,,,web:149,official_website,2026-07-21T12:44:47+00:00
+150,ECCO,ECCO,fashion,RU,,,,,,https://www.ecco.ru,,not_configured,,,web:150,official_website,2026-07-21T12:44:47+00:00

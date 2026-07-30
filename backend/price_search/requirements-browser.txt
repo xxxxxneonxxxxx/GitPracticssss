@@ -1,0 +1,2 @@
+# Optional universal browser fallback for JavaScript/session-protected stores.
+playwright>=1.40,<2
